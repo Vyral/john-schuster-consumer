@@ -1,8 +1,13 @@
 ---
-publish_as_a_podcast: false
+publish_as_a_podcast: true
 layout: post
 title: Should You Sell Your Twin Cities Home in Winter?
-episode_description:
+episode_description: If you’ve been told a winter listing means accepting less
+  money, that advice misses how the market actually works. Snow can hide a
+  home’s exterior and short days can make rooms feel darker, but buyers who tour
+  in the cold tend to be more serious. In this video, I share how to launch and
+  price a Minnesota home in winter so the season works in your favor. Watch the
+  video to see what a strong winter launch looks like.
 date: 2026-11-23T05:00:00Z
 hidden: false
 tags:
@@ -10,10 +15,10 @@ subtitle: Fewer listings and more serious buyers can work in your favor, as long
   as your presentation and pricing are built for the season.
 excerpt: Fewer listings and more serious buyers can work in your favor, as long
   as your presentation and pricing are built for the season.
-enclosure:
+enclosure: https://storage.googleapis.com/podcast-shows/John%20Schuster/2026/Winter%20Selling%20Myths.mp4
 pullquote: Winter changes the market, but it doesn’t automatically weaken the seller.
 enclosure_type: video/mp4
-enclosure_time:
+enclosure_time: '16630059'
 use_youtube_image: true
 youtube_alternate_image: /uploads/should-you-take-your-home-off-the-market-for-the-holidays-2-1.jpg
 youtube_code: aBXXtuueGa0
