@@ -13,8 +13,8 @@ excerpt: After years of selling homes across the Twin Cities, I'm sharing where
   I think buyers will gain ground and which homes will still sell well next
   year.
 enclosure:
-pullquote: 'PQ: Updated, move-in-ready homes in great locations will still sell
-  very well, period.'
+pullquote: Updated, move-in-ready homes in great locations will still sell very
+  well, period.
 enclosure_type: video/mp4
 enclosure_time:
 use_youtube_image: true
