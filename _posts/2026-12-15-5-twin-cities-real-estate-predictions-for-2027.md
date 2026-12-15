@@ -25,11 +25,13 @@ CTA_button_link:
 ---
 {% include author-box.html %} {% include cta-main-box.html %}
 
-After more than 20 years of selling real estate in the Twin Cities, I think 2027 is going to surprise a lot of people. Some homes will have a harder time next year while others keep selling well, and I've boiled what I expect down to five predictions.
+[**See Your Homes Estimated Value Instantly**](https://www.johnschustergroup.com/home_value){: target="_blank" rel="noopener"}
+
+After more than 20 years of selling real estate in the Twin Cities, I think 2027 is going to surprise a lot of people. Some homes will have a harder time next year while others keep selling well, and I’ve boiled what I expect down to five predictions.
 
 **\#1 Buyer negotiating power.** I expect buyers to have more negotiating power in 2027, especially on overpriced or [poorly marketed homes](https://www.johnschustergroup.com/comprehensive_marketing_plan).
 
-**\#2 More price reductions.** We'll also see more price reductions from sellers who haven't adjusted their expectations to [our current market](https://www.johnschustergroup.com/blog/navigating-minnesotas-housing-market-trends-insights).
+**\#2 More price reductions.** We’ll also see more price reductions from sellers who haven’t adjusted their expectations to [our current market](https://www.johnschustergroup.com/blog/navigating-minnesotas-housing-market-trends-insights).
 
 {% include pullquote.html %}
 
@@ -37,8 +39,8 @@ After more than 20 years of selling real estate in the Twin Cities, I think 2027
 
 **\#4 Condo headwinds.** Condos with [high HOA fees](https://www.bankrate.com/mortgages/how-hoas-are-becoming-shadow-mortgages/) or financial issues could face some real headwinds next year.
 
-**\#5 More homeowners moving.** Finally, I think we're going to see more homeowners make a move after sitting on the sidelines for so many years.
+**\#5 More homeowners moving.** Finally, I think we’re going to see more homeowners make a move after sitting on the sidelines for so many years.
 
-Keep in mind, folks, that I don't expect every [neighborhood or price point](https://www.johnschustergroup.com/blog/twin-cities-suburbs-worth-watching-in-2026) to behave the same way. If you're thinking of making a move in 2027, let's strategize. Call or text me at [**952-222-9000**](tel:9522229000)**,**, email me at [**john@johnschustergroup.com**](mailto:john@johnschustergroup.com), or visit [**johnschustergroup.com**](https://www.johnschustergroup.com/).
+Keep in mind, folks, that I don’t expect every [neighborhood or price point](https://www.johnschustergroup.com/blog/twin-cities-suburbs-worth-watching-in-2026) to behave the same way. If you’re thinking of making a move in 2027, let’s strategize. Call or text me at [**952-222-9000**](tel:9522229000)**,**, email me at [**john@johnschustergroup.com**](mailto:john@johnschustergroup.com), or visit [**johnschustergroup.com**](https://www.johnschustergroup.com/).
 
 I look forward to helping you plan your next move.
