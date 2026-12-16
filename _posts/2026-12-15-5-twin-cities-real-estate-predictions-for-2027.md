@@ -1,8 +1,14 @@
 ---
-publish_as_a_podcast: false
+publish_as_a_podcast: true
 layout: post
 title: 5 Twin Cities Real Estate Predictions for 2027
-episode_description:
+episode_description: If you're planning a move in the Twin Cities, next year may
+  not play out the way a lot of people expect. I've been selling real estate
+  here for over 20 years, and I don't expect every neighborhood or price point
+  to behave the same way. In this video, I'll share five predictions for 2027 so
+  you can see where buyers, sellers, and condo owners may stand before you make
+  a move. Watch the video to see which of my predictions could affect your
+  plans.
 date: 2026-12-15T05:00:00Z
 hidden: false
 tags:
@@ -12,11 +18,11 @@ subtitle: After years of selling homes across the Twin Cities, I'm sharing where
 excerpt: After years of selling homes across the Twin Cities, I'm sharing where
   I think buyers will gain ground and which homes will still sell well next
   year.
-enclosure:
+enclosure: https://storage.googleapis.com/podcast-shows/John%20Schuster/2026/5%20Twin%20Cities%20Real%20Estate%20Predictions%20for%202027.mp4
 pullquote: Updated, move-in-ready homes in great locations will still sell very
   well, period.
 enclosure_type: video/mp4
-enclosure_time:
+enclosure_time: '4035350'
 use_youtube_image: true
 youtube_alternate_image: /uploads/5-twin-cities-real-estate-predictions-for-2027-2.jpg
 youtube_code: ti6l6I9gAHM
